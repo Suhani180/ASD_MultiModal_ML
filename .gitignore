@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# Virtual environment
+venv/
+.env
+
+# Data (keep raw data private)
+data/raw/
+data/processed/
+
+# Model artifacts
+models/saved/
+*.joblib
+*.pt
+
+# Outputs
+outputs/
+
+# OS / Editor
+.vscode/
+.DS_Store
+Thumbs.db
